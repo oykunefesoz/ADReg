@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',()=>{const button=form.querySelector('button[type="submit"]');if(button&&!button.disabled){button.dataset.original=button.textContent;button.textContent='Working…';button.disabled=true;}}));});

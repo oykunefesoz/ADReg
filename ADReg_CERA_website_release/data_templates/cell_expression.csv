@@ -1,0 +1,2 @@
+gene_id,cell_type,expression_score,cohort_id,source
+GENE1,microglia,0.74,cohort_A,single_cell_RNAseq

@@ -1,0 +1,2 @@
+transcription_factor,target_gene,cell_type,regulon_score,cohort_id,source
+SPI1,GENE1,microglia,0.68,cohort_A,regulon_inference

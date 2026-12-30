@@ -1,0 +1,2 @@
+variant_id,gene_id,link_score,source,cohort_id
+rs_example,GENE1,0.82,enhancer_to_gene_method,cohort_A

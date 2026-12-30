@@ -1,0 +1,6 @@
+variant_id,risk_allele,p_value,allele_frequency,odds_ratio,beta,confidence_interval,mapped_gene,study_accession,chromosome_position,source
+rs8025980,G,1e-8,0.3448,0.96,,0.94-0.97,"RN7SL354P;SPPL2A",GCST90027158,15:50701814,https://www.ebi.ac.uk/gwas/studies/GCST90027158/
+rs602602,A,2e-15,0.2795,0.94,,0.93-0.96,MINDY2-DT,GCST90027158,15:58764824,https://www.ebi.ac.uk/gwas/studies/GCST90027158/
+rs117618017,T,2e-25,0.1439,1.11,,1.09-1.13,APH1B,GCST90027158,15:63277703,https://www.ebi.ac.uk/gwas/studies/GCST90027158/
+rs3848143,G,8e-11,0.2199,1.05,,1.04-1.07,SNX1,GCST90027158,15:64131307,https://www.ebi.ac.uk/gwas/studies/GCST90027158/
+rs12592898,A,4e-9,0.1327,0.94,,0.92-0.96,CTSH,GCST90027158,15:78936857,https://www.ebi.ac.uk/gwas/studies/GCST90027158/
